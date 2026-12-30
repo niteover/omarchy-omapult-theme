@@ -16,6 +16,8 @@ The theme turns on right away and appears in the list as Omapult. To go back, pi
 
 It needs Omarchy 4 and was tested on 4.6.
 
+The preview in the theme list is my own desktop: the bar and window buttons there come from other plugins, the theme only brings colors, wallpapers and the cursor.
+
 ## What it looks like
 
 ### Menu
