@@ -32,3 +32,5 @@ omarchy theme install https://github.com/niteover/omarchy-pult-theme
 ## Лицензия
 
 MIT. Курсор сделан из значков [Material Design Icons](https://pictogrammers.com/library/mdi/) (Apache 2.0).
+
+Портрет Мари нарисован нейросетью (ChatGPT).

@@ -12,4 +12,6 @@ It includes terminal, editor and window colors, the look of the shell's popups, 
 
 MIT. The cursor is made from [Material Design Icons](https://pictogrammers.com/library/mdi/) (Apache 2.0).
 
+Mari's portrait was generated with ChatGPT.
+
 [Русский](README.md)
