@@ -1,36 +1,65 @@
-# Пульт: тема для Omarchy
+# Omapult theme
 
-Чёрный экран, горячий оранжевый и кобальт. Оранжевым горит то, что сейчас живое, кобальт показывает, где курсор, красный оставлен для тревоги.
+[Русский](README.ru.md)
 
-![Рабочий стол в теме «Пульт»](preview.png)
+Recolors [Omarchy](https://omarchy.org) with one command: terminal, editors, window borders, menu, notifications and lock screen. It also brings three wallpapers and its own cursor.
 
-## Установка
+<img src="assets/desktop.webp" width="900" alt="A desktop in the Omapult theme: editor, terminal and a notification">
+
+## Install
 
 ```sh
-omarchy theme install https://github.com/niteover/omarchy-pult-theme
+omarchy theme install https://github.com/niteover/omarchy-omapult-theme
 ```
 
-Тема появится в списке под именем Pult и сразу включится. Вернуться к прежней можно в меню тем.
+The theme turns on right away and appears in the list as Omapult. To go back, pick another one in the theme menu.
 
-## Что внутри
+It needs Omarchy 4 and was tested on 4.6.
 
-- цвета для терминала, редакторов и окон (`colors.toml`)
-- вид окошек оболочки: меню, уведомления, экран блокировки (`shell.toml`)
-- свой курсор
-- трое обоев
+## What it looks like
 
-![Ещё двое обоев: пластинка и клавиши](assets/walls.webp)
+### Menu
 
-## Подходит к ней
+<img src="assets/menu.webp" width="260" alt="Menu">
 
-- [Пульт](https://github.com/niteover/omarchy-pult): панель по клавише с часами, музыкой и программами
-- [Бровь](https://github.com/niteover/omarchy-brow): живой вырез камеры на MacBook
-- [Омари](https://github.com/niteover/omarchy-omari): голосовая помощница
+### Lock screen
 
-[English](README.en.md)
+<img src="assets/lock.webp" width="620" alt="Lock screen">
 
-## Лицензия
+### System monitor
 
-MIT. Курсор сделан из значков [Material Design Icons](https://pictogrammers.com/library/mdi/) (Apache 2.0).
+<img src="assets/btop.webp" width="620" alt="System monitor">
 
-Портрет Мари нарисован нейросетью (ChatGPT).
+## What the colors mean
+
+- **Black** wherever possible, so the screen is easy on the eyes.
+- **Orange** for what is live: the active window, the music that's playing.
+- **Blue** for the cursor and selection.
+- **Red** only for alarms.
+
+## Wallpapers
+
+![The wallpaper with Mari](assets/mari.webp)
+
+Next picture: `omarchy theme bg next`.
+
+![Two more wallpapers: a record and piano keys](assets/walls.webp)
+
+## Update and remove
+
+```sh
+omarchy theme update
+omarchy theme remove omapult
+```
+
+Switch to another theme before removing it.
+
+## Goes well with
+
+- [Omapult](https://github.com/niteover/omapult): clock, apps and limits on one key
+- [Omabrow](https://github.com/niteover/omabrow): a live camera notch for MacBooks
+- [Omari](https://github.com/niteover/omarchy-omari): an assistant you can talk to or text
+
+## What it's made of
+
+The palette and wallpapers are original, MIT. The cursor is made from [Material Design Icons](https://pictogrammers.com/library/mdi/) (Apache 2.0). Mari's portrait was generated with ChatGPT.
