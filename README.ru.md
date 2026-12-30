@@ -56,6 +56,7 @@ omarchy theme remove omapult
 
 ## Подходит к ней
 
+- [Omaspaces](https://github.com/niteover/omaspaces): рабочие столы логотипами программ
 - [Omapult](https://github.com/niteover/omapult): часы, программы и лимиты по одной клавише
 - [Omabrow](https://github.com/niteover/omabrow): живой вырез камеры на MacBook
 - [Омари](https://github.com/niteover/omarchy-omari): помощница, с которой можно говорить и переписываться

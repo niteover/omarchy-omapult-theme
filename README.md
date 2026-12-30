@@ -56,6 +56,7 @@ Switch to another theme before removing it.
 
 ## Goes well with
 
+- [Omaspaces](https://github.com/niteover/omaspaces): workspaces shown as app logos
 - [Omapult](https://github.com/niteover/omapult): clock, apps and limits on one key
 - [Omabrow](https://github.com/niteover/omabrow): a live camera notch for MacBooks
 - [Omari](https://github.com/niteover/omarchy-omari): an assistant you can talk to or text
