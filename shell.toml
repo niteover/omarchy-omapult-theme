@@ -1,0 +1,136 @@
+# «Пульт»: вид окошек оболочки. Кобальт = курсор, рамок почти нет, форма держится плашками.
+[bar]
+background       = "#0d0d10"
+background-alpha = 1.0
+text             = "#f1ece0"
+active           = "#ff7a3d"
+scale-with-font  = true
+size-horizontal  = 32
+size-vertical    = 32
+icon-size        = 14
+icon-canvas      = 18
+icon-slot        = 28
+
+[hyprland]
+active-border            = "#ff7a3d"
+active-border-foreground = "#2b2b34"
+
+[controls]
+normal-color        = "#f1ece0"
+normal-fill-alpha   = 0.07
+normal-border       = "#f1ece0"
+normal-border-width = 0
+normal-border-alpha = 0.0
+hover-cursor-color        = "#4a64f5"
+hover-cursor-fill-alpha   = 0.18
+hover-cursor-border       = "#4a64f5"
+hover-cursor-border-width = 2
+hover-cursor-border-alpha = 1.0
+focus-color        = "#4a64f5"
+focus-fill-alpha   = 0.18
+focus-border       = "#4a64f5"
+focus-border-width = 2
+focus-border-alpha = 1.0
+selected-color        = "#4a64f5"
+selected-fill-alpha   = 0.9
+selected-border       = "#4a64f5"
+selected-border-width = 0
+selected-border-alpha = 1.0
+pressed-fill-alpha   = 1.0
+selection-fill-alpha = 0.55
+
+[spacing]
+scale = 1.0
+scale-with-font = true
+control-height   = 30
+popup-row-height = 30
+panel-padding    = 18
+popup-padding    = 16
+
+[font]
+base-size = 13
+
+[popups]
+background       = "#0d0d10"
+background-alpha = 1.0
+text             = "#f1ece0"
+border           = "#2b2b34"
+border-alpha     = 1.0
+border-width     = 2
+
+[tooltip]
+background       = "#1b1b22"
+background-alpha = 1.0
+text             = "#f1ece0"
+border           = "#3a3a45"
+border-alpha     = 1.0
+
+[notifications]
+background       = "#ff7a3d"
+background-alpha = 1.0
+text             = "#0d0d10"
+border           = "#ff7a3d"
+border-alpha     = 1.0
+countdown        = "#0d0d10"
+
+[launcher]
+background                = "#0d0d10"
+background-alpha          = 1.0
+text                      = "#f1ece0"
+border                    = "#2b2b34"
+border-alpha              = 1.0
+scrim                     = "#000000"
+scrim-alpha               = 0.55
+selected-background       = "#4a64f5"
+selected-background-alpha = 1.0
+selected-text             = "#ffffff"
+selected-border           = "#4a64f5"
+selected-border-alpha     = 1.0
+
+[menu]
+background                = "#0d0d10"
+background-alpha          = 1.0
+text                      = "#f1ece0"
+border                    = "#2b2b34"
+border-alpha              = 1.0
+border-width              = 2
+scrim                     = "#000000"
+scrim-alpha               = 0.55
+selected-background       = "#1b2147"
+selected-background-alpha = 1.0
+selected-text             = "#a9b8ff"
+selected-border           = "#4a64f5"
+selected-border-alpha     = 1.0
+selected-border-width     = 2
+
+[polkit]
+background       = "#0d0d10"
+background-alpha = 1.0
+text             = "#f1ece0"
+text-error       = "#ee4558"
+border           = "#ff7a3d"
+border-error     = "#ee4558"
+border-alpha     = 1.0
+scrim            = "#000000"
+scrim-alpha      = 0.65
+accent           = "#ff7a3d"
+
+[lock]
+background       = "#ff7a3d"
+background-alpha = 1.0
+text             = "#0d0d10"
+placeholder      = "#6e3114"
+text-error       = "#ee4558"
+border           = "#ff7a3d"
+border-active    = "#ff7a3d"
+border-error     = "#ee4558"
+border-alpha     = 1.0
+selection        = "#4a64f5"
+selection-alpha  = 0.6
+
+[image-picker]
+text                    = "#f1ece0"
+selected-border         = "#4a64f5"
+selected-border-alpha   = 1.0
+unselected-border       = "#2b2b34"
+unselected-border-alpha = 1.0

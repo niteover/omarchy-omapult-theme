@@ -1,0 +1,34 @@
+# «Пульт»: чёрный экран, горячий оранжевый, кобальт
+# Оранжевый = живое, кобальт = курсор, красный = тревога.
+mode = "dark"
+
+accent = "#ff7a3d"
+selection = "#2c3fb0"
+muted = "#7b7a86"
+
+background = "#0d0d10"
+dark_background = "#08080a"
+darker_background = "#000000"
+lighter_background = "#1c1c22"
+
+foreground = "#f1ece0"
+dark_foreground = "#9a98a3"
+light_foreground = "#f6f2e8"
+bright_foreground = "#ffffff"
+
+red = "#ee4558"
+yellow = "#f7b74f"
+orange = "#ff7a3d"
+green = "#7fcf9f"
+cyan = "#5cc4e8"
+blue = "#7d92ff"
+magenta = "#b79bea"
+brown = "#8f8778"
+
+bright_red = "#ff7282"
+bright_yellow = "#ffd07f"
+bright_green = "#a9e3bf"
+bright_cyan = "#8fdaf4"
+bright_blue = "#a9b8ff"
+bright_magenta = "#d2bef7"
+hyprland_active_border = "#ff7a3d"
